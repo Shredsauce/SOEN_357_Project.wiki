@@ -1,4 +1,4 @@
-**Meeting notes:**
+# **Meeting notes:**
 
 Focus on employment support part
 Not focus on deisgning just yet, just on research and analysis section.
@@ -13,3 +13,9 @@ why might be mistrusted (the errors). Not writing just yet.
 Try to get 5 responses each for 20 total.
 
 Setup Github (need everyone's email, for google docs as well.)
+
+## Todo List: 
+Research on AI Transparency and Employment support
+Come up with survey questions (around 5 each) by Monday morning.
+The survey goes out by Monday night
+Meeting on Tuesday 10:05 am
